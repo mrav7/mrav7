@@ -35,51 +35,30 @@ I build software, data solutions and automation tools to address real operationa
 
 ## Technical stack
 
-*Technologies used in professional work and technical projects.*
-
 **Languages**  
-TypeScript · Python · Java · SQL · C# · Dart
+TypeScript · JavaScript · Python · Java · SQL · C# · Dart
 
 **Backend**  
-Node.js · NestJS · FastAPI · Spring Boot · .NET
+Node.js · NestJS · FastAPI · Spring Boot · Fastify
 
 **Frontend**  
-React · Next.js · Angular · Astro · Flutter
+React · Next.js · Angular · Astro · Tailwind CSS
 
-**Data & Persistence**  
-PostgreSQL · MySQL · SQLite · Microsoft Fabric · PySpark · Databricks
+**Mobile**  
+Flutter · Ionic · Capacitor
+
+**Desktop**  
+.NET · WPF
+
+**Databases**  
+PostgreSQL · MySQL · SQL Server · SQLite · PostGIS
+
+**Data Engineering & Analytics**  
+Microsoft Fabric · pandas · PySpark · Databricks · Delta Lake · Power BI · Power Query · DAX
 
 **Tools & Infrastructure**  
-Linux · Docker · Git · GitHub Actions · Cloudflare
+Linux · Git · Docker · Docker Compose · GitHub Actions · Cloudflare
 
 ---
 
-## Selected projects
-
-### [Software Operations API](https://github.com/mrav7/software-operations-api)
-
-Transactional backend with explicit lifecycle management and concurrency control.
-
-`Java` · `Spring Boot` · `PostgreSQL`
-
-### [FinLedger API](https://github.com/mrav7/abaqus-finledger-api)
-
-Financial ledger API with relational integrity, authentication and automated tests.
-
-`Python` · `FastAPI` · `PostgreSQL`
-
-### [Telemetry Monitor](https://github.com/mrav7/telemetry-monitor)
-
-Concurrent TCP telemetry ingestion with bounded resource management.
-
-`Core Java` · `TCP` · `Virtual Threads`
-
-### [Santiago Territorial Inequality](https://github.com/mrav7/santiago-territorial-inequality)
-
-Reproducible data integration and territorial inequality analysis, with a partial Lakehouse extension in Databricks.
-
-`Python` · `SQL` · `PySpark` · `Delta Lake`
-
----
-
-<sub>Based in Chile · Spanish (Native) · English (C1)</sub>
+<sub>Based in Chile (UTC-3) · Spanish (Native) · English (C1)</sub>
