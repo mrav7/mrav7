@@ -2,6 +2,8 @@
 
 **Software Engineer · Backend & Data Engineering**
 
+:chile: Based in Chile · UTC−3 / UTC−4
+
 I build software, data solutions and automation tools to address real operational needs. My experience spans backend services, web applications, system integrations and data analytics.
 
 [Portfolio — mrav.dev](https://mrav.dev/) · [LinkedIn](https://www.linkedin.com/in/mrav7)
@@ -60,5 +62,3 @@ Microsoft Fabric · pandas · PySpark · Databricks · Delta Lake · Power BI ·
 Linux · Git · Docker · Docker Compose · GitHub Actions · Cloudflare
 
 ---
-
-<sub>Based in Chile (UTC-3) · Spanish (Native) · English (C1)</sub>
